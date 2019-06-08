@@ -1,1 +1,3 @@
-Welcome to the rateMyCourse wiki!
+# 公客网wiki
+
+通过本Wiki，你可以了解此项目的功能，特点，以及部署方式等。
