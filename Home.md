@@ -21,3 +21,5 @@
 * <a href="https://github.com/noenergysoftware/rateMyCourse/releases/tag/alpha">Version Alpha</a>
 
 * <a href="https://github.com/noenergysoftware/rateMyCourse/releases/tag/beta">Version Beta</a>
+
+* <a href="https://github.com/noenergysoftware/rateMyCourse/releases/tag/gamma">Version Gamma</a>
